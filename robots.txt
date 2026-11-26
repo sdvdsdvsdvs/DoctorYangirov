@@ -1,5 +1,2 @@
-
 User-agent: *
-Allow: /
-
-Sitemap: https://doctoryangirov.ru/sitemap.xml
+Disallow: /
